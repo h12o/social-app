@@ -27,6 +27,8 @@ export enum Features {
   WebListVirtualizationEnable = 'web_list:virtualization:enable',
   WebAppQrCardEnable = 'web_app_qr_card:enable',
   PollsEnable = 'polls:enable',
+  NativeMenusEnable = 'native_menus:enable',
+  TopicsEnable = 'topics:enable',
 
   // values
   AtmosphereScreenBlogPostConfig = 'atmosphere_screen:blog_post:config',
